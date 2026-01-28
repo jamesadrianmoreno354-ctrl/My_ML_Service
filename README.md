@@ -1,1 +1,1 @@
-# My_ML_Service
+This is the repo for machine learning project
